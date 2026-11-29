@@ -7,5 +7,3 @@ on:
 jobs:
   ci:
     uses: roleparty/roleparty-ci/.github/workflows/rust.yml@main
-    with:
-      apt-packages: pkg-config libfontconfig-dev
